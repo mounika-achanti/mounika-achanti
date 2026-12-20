@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm MOUNIKA ACHANTI👋
 
-<!--
-**mounika-achanti/mounika-achanti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Tech VLSI student | Aspiring Physical Design Engineer
 
-Here are some ideas to get you started:
+## What I'm learning
+- Digital Electronics and CMOS
+- Verilog, Tcl, Python
+- Static Timing Analysis (STA)
+- RTL to GDSII flow with OpenLane / OpenROAD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goal
+Get a Physical Design Engineer role within a year.
+
+## Connect
+LinkedIn: https://www.linkedin.com/in/achanti-mounika-94125225a/
